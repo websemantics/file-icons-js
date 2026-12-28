@@ -1034,7 +1034,7 @@
     ["unity3d-icon", ["medium-blue", "medium-blue"], /\.unity$/i],
     ["unity3d-icon", ["medium-maroon", "medium-maroon"], /\.unityproj$/i],
     ["uno-icon", ["dark-blue", "dark-blue"], /\.uno$/i],
-    ["unreal-icon", [null, null], /\.uc$/i, , false, , /\.uc$/i, /^UnrealScript$/i],
+    ["unreal-icon", [null, null], /\.(?:uc|uasset|uplugin|uproject|umap)$/i, , false, , /\.(?:uc|uasset|uplugin|uproject|umap)$/i, /^UnrealScript$/i],
     ["link-icon", ["dark-blue", "dark-blue"], /\.url$/i],
     ["urweb-icon", ["medium-maroon", "medium-maroon"], /\.ur$/i, , false, , /\.ur$/i, /^UrWeb$|^Ur(?:\/Web)?$/i],
     ["urweb-icon", ["dark-blue", "dark-blue"], /\.urs$/i],
